@@ -1,0 +1,19 @@
+{
+  "extra_args": [
+    "--draft",
+    "mtp",
+    "--mtp",
+    "/models/qwen4/mtp-rt",
+    "--spec",
+    "4",
+    "--spec-min-p",
+    "0.5",
+    "--suffix-draft",
+    "0"
+  ],
+  "env": {
+    "STRATA_W7900_QSA_VB": "1",
+    "STRATA_W7900_PF_BF16W": "1",
+    "STRATA_MTP_KEEP": "1"
+  }
+}

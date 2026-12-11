@@ -1,0 +1,7 @@
+{
+  "extra_args": [],
+  "env": {
+    "STRATA_W7900_QSA_VB": "1",
+    "STRATA_W7900_PF_BF16W": "1"
+  }
+}
